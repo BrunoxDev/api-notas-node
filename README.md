@@ -3,7 +3,7 @@
 ![Capa do projeto](capa.svg)
 
 
-> Projeto de portfólio de **Bruno Henrique da Silva Magalhães** ([@BrunoxDev](https://github.com/BrunoxDev)), criado em **25/12/2026**.
+> Projeto que desenvolvi para o meu portfólio — sou o **Bruno Henrique da Silva Magalhães** ([@BrunoxDev](https://github.com/BrunoxDev)).
 > Skill: **Node.js (JavaScript)** · Nível: **Básico/Intermediário**
 
 ## O que é
@@ -17,10 +17,14 @@ curl -X POST http://localhost:3000/alunos -H 'Content-Type: application/json' -d
 curl http://localhost:3000/media
 ```
 
-## O que este projeto demonstra
-- Servidor HTTP e roteamento manual
-- JSON e códigos de status
-- Validação de entrada
 
 ## Autor
-Bruno Henrique da Silva Magalhães — professor de Robótica Educacional e desenvolvedor Front-end, Back-end e Mobile, Guarulhos/SP.
+Eu, Bruno Henrique da Silva Magalhães — professor de Robótica Educacional e desenvolvedor, de Guarulhos/SP.
+
+## Habilidades desenvolvidas
+
+Neste projeto, desenvolvi e pratiquei:
+
+- Servidor HTTP em Node.js puro, sem dependências
+- Roteamento manual e respostas em JSON
+- Validação de entrada e códigos de status
